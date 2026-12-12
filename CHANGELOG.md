@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4 (2026-12-12)
+
+### Changed
+- Built with Go 1.27.5.
+- Bumped dependencies: Fiber websocket 1.3.3, Fiber html template 3.1.2, golang-jwt 5.4.0,
+  fasthttp 1.82.0, x/crypto 0.61.0, x/net 0.65.0, x/sys 0.51.0, x/text 0.45.0.
+
 ## 1.3 (2026-11-23)
 
 ### Fixed
